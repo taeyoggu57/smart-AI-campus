@@ -1,0 +1,2 @@
+# smart-AI-campus
+ai
